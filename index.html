@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paradise Gateways | Explore Lakshadweep</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img class="logo" src="images/logo.jpg" alt="Paradise Gateways logo">
+        <span class="brand-title">Paradise Gateways</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="iconicplace.html" class="nav-link">Iconic Places</a>
+        <a href="adventure.html" class="nav-link">Adventure</a>
+        <a href="resort.html" class="nav-link">Resorts &amp; Stays</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="tripToggle" aria-label="Open saved trip">
+          <span>My Trip</span>
+          <span class="badge" id="tripCount">0</span>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <span id="themeIcon">&#9790;</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Lakshadweep Highlights">
+      <div class="hero-slideshow" id="heroSlideshow">
+        <div class="hero-slides"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+          <p class="hero-eyebrow">Union Territory of India</p>
+          <h1 class="hero-title">Lakshadweep</h1>
+          <p class="hero-subtitle">Turquoise lagoons, vibrant coral reefs, and serene island gateways.</p>
+          <div class="hero-actions">
+            <a href="iconicplace.html" class="btn btn-primary">Explore Islands</a>
+            <a href="adventure.html" class="btn btn-outline">Discover Adventures</a>
+          </div>
+        </div>
+        <button class="slide-btn prev" id="prevSlide" aria-label="Previous slide">&#10094;</button>
+        <button class="slide-btn next" id="nextSlide" aria-label="Next slide">&#10095;</button>
+        <div class="slide-dots" id="slideDots" aria-label="Slide indicators"></div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-header">
+        <h2>Things to See</h2>
+        <p>Discover the inhabited coral islands of the Lakshadweep archipelago.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="images/img1.jpg" alt="Agatti Island" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Agatti Island</h3>
+            <p>Famous for vibrant coral reefs, clear lagoons, and the archipelago's gateway aerodrome.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="images/img2.jpg" alt="Amini Island" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Amini Island</h3>
+            <p>Known for traditional stone engravers, coconut-shell crafts, and rich folksong heritage.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="images/img3.jpg" alt="Bitra Island" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Bitra Island</h3>
+            <p>The smallest inhabited island, surrounded by a vast 45.61 sq km emerald lagoon.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="images/img4.jpg" alt="Chetlat Island" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Chetlat Island</h3>
+            <p>Features a scenic eastern belt of coral delta and peaceful coastal stretches.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="images/img5.jpg" alt="Kadmat Island" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Kadmat Island</h3>
+            <p>A long, narrow island blessed with powdery white beaches and a wide western lagoon.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="images/img6.jpeg" alt="Kalpeni Island" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Kalpeni Island</h3>
+            <p>Home to a massive lagoon ideal for kayaking, reef walking, and sunset views.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="images/img7.jpg" alt="Kavaratti Island" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Kavaratti Island</h3>
+            <p>The capital of Lakshadweep, offering calm lagoons, mosques, and marine aquariums.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="images/img8.jpg" alt="Kiltan Island" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Kiltan Island</h3>
+            <p>Characterized by high storm beaches and a tranquil 1.76 sq km lagoon.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="images/img9.jpg" alt="Minicoy Island" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Minicoy Island</h3>
+            <p>The southernmost island near the 9-Degree Channel, famed for its historic lighthouse.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Things to Do</h2>
+          <p>Thrilling water sports and serene coastal experiences across the islands.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-media">
+              <img src="images/a1.avif" alt="Parasailing" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Parasailing</h3>
+              <p>Soar high above crystal-clear waters for panoramic aerial views of the atolls.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="images/a2.avif" alt="Scuba Diving" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Scuba Diving</h3>
+              <p>Explore thriving coral gardens and marine life at Bangaram, Minicoy, and Kavaratti.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="images/a3.webp" alt="Water Sports" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Water Sports</h3>
+              <p>Enjoy supervised snorkelling, canoeing, and lagoon adventures for all skill levels.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="images/a4.jpg" alt="Kitesurfing" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Kitesurfing</h3>
+              <p>Harness steady coastal winds to glide across the flat, shallow island lagoons.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="images/a5.jpg" alt="Boating" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Boating</h3>
+              <p>Sail between islands or cruise over glass-bottom reefs in calm turquoise waters.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="images/a6.jpg" alt="Fishing" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>Fishing</h3>
+              <p>Experience traditional reef and deep-sea angling along the Lakshadweep coast.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-header">
+        <h2>Travel Essentials</h2>
+        <p>Helpful planning tips before setting sail for the Lakshadweep archipelago.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Best Time to Visit</h3>
+          <p>October to May offers calm seas, clear underwater visibility for diving, and pleasant coastal breezes.</p>
+        </div>
+        <div class="info-card">
+          <h3>How to Reach</h3>
+          <p>Regular flights operate from Kochi to Agatti Island, alongside passenger ships connecting Kochi to multiple islands.</p>
+        </div>
+        <div class="info-card">
+          <h3>Entry Permits</h3>
+          <p>All visitors require an entry permit issued by the Lakshadweep Administration, typically arranged via authorized tour packages.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Paradise Gateways &mdash; Lakshadweep Travel Guide.</p>
+      <div class="footer-links">
+        <a href="iconicplace.html">Iconic Places</a>
+        <a href="adventure.html">Adventure</a>
+        <a href="resort.html">Resorts &amp; Stays</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

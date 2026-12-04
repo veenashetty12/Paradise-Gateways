@@ -1,136 +1,179 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<title></title>
-	<link rel="stylesheet" type="text/css" href="iconicplace.css">
-
-
-	<style type="text/css">
-		img{
-			width:40%;
-			height:300px;
-
-		}
-		p{
-			font-family:monospace;
-			font-size: 20px;
-			
-			padding:20px;
-			text-align:justify;
-		}
-		#h3{
-			background-color:#483d8b;
-			color: white;
-			width:100%;
-			
-
-		}
-		#one,h2,#three,#five,#seven,#nine{
-			padding-left:200px;
-			margin-left:30%; 
-		}
-		#two,h2,#four,#six,#eight,#ten{
-			padding-right:200px;
-			margin-right:30%; 
-		}
-	</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iconic Places | Paradise Gateways</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
 <body>
-	<fieldset style="width=100%;height:600vh; border-color:black;">
-	<div id="head">
-		<img class="logo" src="images/logo.jpg" alt="my website logo">
-	<h1 class="h1"> Paradise Gateways</h1></div>
-	
-<div class="image">
-<div class="slideshow" style="width:500; height: 500; "></div></div>
-<div class="text"><marquee>Lakshadweep</marquee></div>
-</div>
-		<ul>
-		<li><a href="iconicplace.html">Iconic Place</a></li>
-		<li><a href="adventure.html">Adventure</a></li>
-	
-		<li><a href="resort.html">Resorts and Stays</a></li>
-	</ul>
-	
-		<div id="h3">
-			<h1 style="font-family:lucida handwriting,serif"> Inhabited Island</h1>
-		</div>
-<img src="images/img1.jpg" style="float:left;">
-<h2>Agatti Island</h2>
-<hr size="2px" color="black">
-<div id="one">
-<p>The Agatti Island is at a distance of 459 km (248 nautical miles) from Kochi and is located the west of Kavaratti Island. It lies between 10o48' and 10 o 53' N latitude and 72o09' and 7o 13' E longitude, having an area of 3.84 sq km, with a maximum length of 10 km and width of 2 km. It has a north- east, south-west trend with a long tail on the south. The lagoon area of this island is 17.50 sq km. In Agatti coral growths and multicolored coral fishes abundant out in its lagoons. Fishing is the most important industry of Agatti. Next to Fishing, Coir and Copra are the main industries.</p></div>
-<hr size="2px">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img class="logo" src="images/logo.jpg" alt="Paradise Gateways logo">
+        <span class="brand-title">Paradise Gateways</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="iconicplace.html" class="nav-link active">Iconic Places</a>
+        <a href="adventure.html" class="nav-link">Adventure</a>
+        <a href="resort.html" class="nav-link">Resorts &amp; Stays</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="tripToggle" aria-label="Open saved trip">
+          <span>My Trip</span>
+          <span class="badge" id="tripCount">0</span>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <span id="themeIcon">&#9790;</span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-<img src="images/img2.jpg" style="float:right;">
-<h2>Amini Island</h2>
-<hr size="2px" color="black">
-<div id="two">
-<p>The Amini Island is at a distance of 407 km (220 nautical miles) from Kochi and located between Kavaratti Island in the south and Kadmat Island in the north. This island has an oval shape with a width of 1.20 km at the broadest point and a length of 2.70 km. It lies between 11o 06' and 11o 08' N latitude and 72o 42' and 72o 45' E longitude, having a land area of 2.60 sq km and lagoon area of 1.50 sq km. This oval shaped island is 2-3 m above the mean sea level, with a depression at the centre. Corals and sand stone is used for building purpose. Talented craftsmen living here are famous for making walking sticks with tortoise shells and coconut shells. It's also famous for stone engravers and has a rich tradition of folksongs.</p>
-</div>
-<hr size="2px">
+  <main>
+    <section class="hero hero-compact" aria-label="Iconic Places Banner">
+      <div class="hero-slideshow" id="heroSlideshow">
+        <div class="hero-slides"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+          <p class="hero-eyebrow">Lakshadweep Archipelago</p>
+          <h1 class="hero-title">Inhabited Islands</h1>
+          <p class="hero-subtitle">Explore the geography, lagoons, and unique culture of all ten inhabited islands.</p>
+        </div>
+        <button class="slide-btn prev" id="prevSlide" aria-label="Previous slide">&#10094;</button>
+        <button class="slide-btn next" id="nextSlide" aria-label="Next slide">&#10095;</button>
+        <div class="slide-dots" id="slideDots" aria-label="Slide indicators"></div>
+      </div>
+    </section>
 
-<img src="images/img3.jpg" style="float:left;">
-<h2>Bitra Island</h2>
-<hr size="2px" color="black">
-<div id="three">
-<p>The Bitra Island is the smallest inhabited island in the territory having a land area of 0.105 sq km. It has length of 0.57 km and a width of 0.28 km at the broadest point. This is at a distance of 483 km (261 nautical miles) from Kochi. The island is located at 11° 36' N I and 72° 11' E longitude. Though the land area is small, its lagoon area is 45.61 sq km.</p></div>
-<hr size="2px">
+    <section class="section container">
+      <div class="filter-bar">
+        <label for="islandSearch" class="sr-only">Search islands</label>
+        <input type="search" id="islandSearch" class="search-input" placeholder="Search islands by name or feature (e.g. lagoon, Kochi, lighthouse)..." data-filter-target=".island-row">
+      </div>
 
-<img src="images/img4.jpg" style="float:right;">
-<h2>Chetlat Island</h2>
-<hr size="2px" color="black">
-<div id="four">
-<p>The Chetlat Island is 56 km on the north of the Amini and 432 km (233 nautical miles) away from Kochi. It lies between 11° 41' and 11° 43' N latitude and 72° 41' and 72° 43' E longitude having an area of 1.40 sq km. The island has 2.68 km length, 0.59 km breadth at the broadest point and has a lagoon of 1.60 sq km. Along the eastern side of the island, there is a wide belt of coral delta formed by storms, which broadens at the north and covers the whole southern end of the island.</p>
-</div>
-<hr size="2px">
+      <div class="island-list">
+        <article class="island-row">
+          <div class="island-media">
+            <img src="images/img1.jpg" alt="Agatti Island" loading="lazy">
+          </div>
+          <div class="island-info">
+            <h2>Agatti Island</h2>
+            <p>Agatti Island is at a distance of 459 km (248 nautical miles) from Kochi and is located west of Kavaratti Island. It lies between 10&deg;48&prime; and 10&deg;53&prime; N latitude and 72&deg;09&prime; and 72&deg;13&prime; E longitude, having an area of 3.84 sq km, with a maximum length of 10 km and width of 2 km. The lagoon area of this island is 17.50 sq km. In Agatti, coral growths and multicolored coral fishes abound in its lagoons. Fishing is the most important industry, followed by coir and copra.</p>
+          </div>
+        </article>
 
-<img src="images/img5.jpg" style="float:left;">
-<h2>Kadmat Island</h2>
-<hr size="2px" color="black">
-<div id="five">
-<p>The Kadmat Island is long and narrow. It is only 0.57 km wide at the broadest point having maximum length of 11 km. It lies between 11° 10' and 11° 16' N latitude and 72° 45' and 72° 48' E longitude, having an area of 3.20 sq km. This island is at a distance of 407 km (220 nautical mil from Kochi and located between Amini Island in the south and Chetlat Island in the north. It has lagoon on the western side, measuring about 2 km at the broadest point with a total area of 37sq km. The island is flat, rising 2 to 3 m in the east and 2 to 4 m in the west above the sea level. There is a sand accumulation the southern part of the island, giving rise to undulations.</p></div>
-<hr size="2px">
+        <article class="island-row reverse">
+          <div class="island-media">
+            <img src="images/img2.jpg" alt="Amini Island" loading="lazy">
+          </div>
+          <div class="island-info">
+            <h2>Amini Island</h2>
+            <p>Amini Island is 407 km (220 nautical miles) from Kochi, located between Kavaratti Island in the south and Kadmat Island in the north. This oval-shaped island has a land area of 2.60 sq km and a lagoon area of 1.50 sq km, rising 2&ndash;3 m above mean sea level. Talented craftsmen living here are famous for making walking sticks with tortoise shells and coconut shells, as well as stone engraving and a rich tradition of folksongs.</p>
+          </div>
+        </article>
 
-<img src="images/img6.jpeg" style="float:right;">
-<h2>Kalpani Island</h2>
-<hr size="2px" color="black">
-<div id="six">
-<p>The Kalpeni Island lies between 10° 03' and 10° 07' N latitude and 73° 37' and 73° 39'E longitude, having on area of 2.79 sq km. The Island is located at a distance of 287 km (155 nautical miles) from Kochi and located south-east of Kavaratti Island and midway between Andrott and Minicoy. It has a very large lagoon measuring about 2.8 km. The Island is aligned in the north-south direction. It is a flat island, rising 2 to 3 m maximum above mean sea level. It has a broader southern portion and tapering narrow northern half. The lagoon extends to an area of 25.60 sqkm.</p>
-</div>
-<hr size="2px">
+        <article class="island-row">
+          <div class="island-media">
+            <img src="images/img3.jpg" alt="Bitra Island" loading="lazy">
+          </div>
+          <div class="island-info">
+            <h2>Bitra Island</h2>
+            <p>Bitra Island is the smallest inhabited island in the territory, having a land area of 0.105 sq km (0.57 km long and 0.28 km wide at the broadest point). It lies 483 km (261 nautical miles) from Kochi at 11&deg;36&prime; N and 72&deg;11&prime; E. Though its land area is small, its surrounding lagoon spans an impressive 45.61 sq km.</p>
+          </div>
+        </article>
 
-<img src="images/img7.jpg" style="float:left;">
-<h2>Kavaratti Island</h2>
-<hr size="2px" color="black">
-<div id="seven">
-<p>The Kavaratti Island is the headquarters of the Union Territory of Lakshadweep. This island is at a distance of 404 km (218 nautical miles) from Kochi and is located between Agatti Island on the west and Andrott Island on the east. It lies between 10o 32' and 10o 35' N latitude and 72o 35' and 72o 40' E longitude, having an area of 4.22 sq km. Maximum length of the island is 5.8 km and width is 1.6 km. It has a lagoon having a length of about 6 km and an area of 4.96 sq km.</p></div>
-<hr size="2px">
+        <article class="island-row reverse">
+          <div class="island-media">
+            <img src="images/img4.jpg" alt="Chetlat Island" loading="lazy">
+          </div>
+          <div class="island-info">
+            <h2>Chetlat Island</h2>
+            <p>Chetlat Island lies 56 km north of Amini and 432 km (233 nautical miles) from Kochi, between 11&deg;41&prime; and 11&deg;43&prime; N latitude and 72&deg;41&prime; and 72&deg;43&prime; E longitude. It has a land area of 1.40 sq km and a lagoon of 1.60 sq km. Along the eastern side, there is a wide belt of coral delta formed by storms that broadens at the north and covers the southern end.</p>
+          </div>
+        </article>
 
-<img src="images/img8.jpg" style="float:right;">
-<h2>Kiltan Island</h2>
-<hr size="2px" color="black">
-<div id="eight">
-<p>The Kiltan Island lies 51 km north-east of Amini Island, between 11° 28' and 11° 30' N latitude and 72° 59' and 73° 01' E longitude, and has an area of 2.20 sq km. It has 3.4 km length and 0.6 km width at the broadest point. On the northern and southern ends of the island, there are high storm beaches. This island is 394 km (213 nautical miles) away from Kochi. Its lagoon area is1.76 sq km.</p>
-</div>
-<hr size="2px">
+        <article class="island-row">
+          <div class="island-media">
+            <img src="images/img5.jpg" alt="Kadmat Island" loading="lazy">
+          </div>
+          <div class="island-info">
+            <h2>Kadmat Island</h2>
+            <p>Kadmat Island is long and narrow, measuring 11 km in length and only 0.57 km at its broadest point, with an area of 3.20 sq km. Located 407 km from Kochi between Amini and Chetlat, it features a wide western lagoon spanning 37 sq km. The island is flat with gentle sand undulations in the south.</p>
+          </div>
+        </article>
 
-<img src="images/img9.jpg" style="float:left;">
-<h2>Minicoy Island</h2>
-<hr size="2px" color="black">
-<div id="nine">
-<p>The Minicoy Island is the southern-most island of Lakshadweep, situated at a distance of 398 km (215 nautical miles) south-west of Kochi between 8° 15' and 8° 20' N latitude and 73° 01' and 73° OS' E longitude, having an area of 4.80 sq km. This island lies near the 9 degree Channel, which is one of the busiest shipping routes and is about 130 km from the northern-most island of Maldives. It has a very large lagoon on the western side, measuring about 6 km across the two entrances, one on the west and the other on the northern-most point .The lagoon areas 30.60 sq km. The island is about 2 m above the mean sea level on the western side and about 3 to 4 m on the eastern side, and is 11 km long.</p></div>
-<hr size="2px">
+        <article class="island-row reverse">
+          <div class="island-media">
+            <img src="images/img6.jpeg" alt="Kalpeni Island" loading="lazy">
+          </div>
+          <div class="island-info">
+            <h2>Kalpeni Island</h2>
+            <p>Kalpeni Island lies between 10&deg;03&prime; and 10&deg;07&prime; N latitude and 73&deg;37&prime; and 73&deg;39&prime; E longitude, with a land area of 2.79 sq km. Located 287 km (155 nautical miles) from Kochi, it is aligned north-south with a broader southern portion and a massive 25.60 sq km lagoon.</p>
+          </div>
+        </article>
 
-<img src="images/img10.jpg" style="float:right;">
-<h2>Androth Island</h2>
-<hr size="2px" color="black">
-<div id="ten">
-<p>The Andrott Island is the largest island with an area of 4.90 sq km, length of 4.66 km and a maximum width of 1.43 km. It lies in the east-west direction, between 10° 48′ and 10° 50′ N latitude and 73° 38′ and 73° 42′ E longitude. It is 119 km (64 nautical miles) away from Kavaratti and 293 km (158 nautical miles) away from Kochi. It is the only island having a very small lagoon area . Andrott is the nearest island to the mainland and has an east-west orientation unlike other islands lying in the north-south direction.It is the Largest island in the Lakshadweep.Thick vegetation mainly coconut groves ,add to the beauty of the island.</p>
-</div>
-<hr size="2px" >
+        <article class="island-row">
+          <div class="island-media">
+            <img src="images/img7.jpg" alt="Kavaratti Island" loading="lazy">
+          </div>
+          <div class="island-info">
+            <h2>Kavaratti Island</h2>
+            <p>Kavaratti Island is the headquarters of the Union Territory of Lakshadweep. Situated 404 km (218 nautical miles) from Kochi between Agatti and Andrott, it covers 4.22 sq km (5.8 km long and 1.6 km wide) and boasts a 6 km lagoon spanning 4.96 sq km.</p>
+          </div>
+        </article>
 
+        <article class="island-row reverse">
+          <div class="island-media">
+            <img src="images/img8.jpg" alt="Kiltan Island" loading="lazy">
+          </div>
+          <div class="island-info">
+            <h2>Kiltan Island</h2>
+            <p>Kiltan Island lies 51 km north-east of Amini Island and 394 km (213 nautical miles) from Kochi. Covering 2.20 sq km with a 1.76 sq km lagoon, the island is noted for high storm beaches on both its northern and southern ends.</p>
+          </div>
+        </article>
 
-</fieldset>
+        <article class="island-row">
+          <div class="island-media">
+            <img src="images/img9.jpg" alt="Minicoy Island" loading="lazy">
+          </div>
+          <div class="island-info">
+            <h2>Minicoy Island</h2>
+            <p>Minicoy Island is the southernmost island of Lakshadweep, located 398 km (215 nautical miles) south-west of Kochi near the busy 9-Degree Channel and about 130 km from the northernmost island of the Maldives. It spans 4.80 sq km (11 km long) with a sweeping 30.60 sq km western lagoon.</p>
+          </div>
+        </article>
+
+        <article class="island-row reverse">
+          <div class="island-media">
+            <img src="images/img10.jpg" alt="Andrott Island" loading="lazy">
+          </div>
+          <div class="island-info">
+            <h2>Andrott Island</h2>
+            <p>Andrott Island is the largest island in Lakshadweep with an area of 4.90 sq km (4.66 km long and 1.43 km wide). Located 293 km from Kochi and 119 km from Kavaratti, it is the nearest island to the mainland and uniquely oriented east-west, lush with thick coconut groves.</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No islands matched your search.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Paradise Gateways &mdash; Lakshadweep Travel Guide.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="adventure.html">Adventure</a>
+        <a href="resort.html">Resorts &amp; Stays</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>

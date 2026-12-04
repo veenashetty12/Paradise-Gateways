@@ -1,164 +1,184 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<title></title>
-	<script type="text/javascript">
-		function validate()
-		{
-			if (document.getElementById('name').value=="")
-				{
-					alert("Please Enter your Name");
-				}
-			else if (document.getElementById('email').value=="")
-				{
-					alert("Please Enter your email");
-				}
-			else if(document.getElementById('comment').value=="")
-				{
-					alert("Please Give a comment");
-				}
-			else
-				{
-					alert("Thanks for your comment");
-				}
-		}
-	</script>
-	<style type="text/css">
-		th{
-			float:left;
-		}
-		
-		input,textarea
-		{
-			width:500px;
-		}
-	</style>
-
-	<link rel="stylesheet" type="text/css" href="resort.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resorts &amp; Stays | Paradise Gateways</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-	<fieldset style="width:100%;height:500vh;">
-	<div id="head">
-		<img class="logo" src="images/logo.jpg"alt="my website logo">
-	<h1  class="h1"> Paradise Gateways</h1></div>
-	
-
-<div class="image">
-<div class="slideshow" style="width:500; height: 500; "></div></div>
-<div class="text"><marquee>Lakshadweep</marquee></div>
-</div>
-<ul>
-		<li><a href="iconicplace.html">Iconic Place</a></li>
-		<li><a href="adventure.html">Adventure</a></li>
-		<li><a href="resort.html">Resorts and Stays</a></li>
-	</ul>
-
-	<div class="one" >
-
-<div class="card">
-	<div class="ibox">
-		<img src="images/r1.webp">
-	</div>
-	<div class="content">
-	<h2>Bangaram Island Beach Resort</h2>
-	<p>Located in the centre of the small Bangaram island, the beach resort offers AC and non-AC accommodations with surreal views of sparkling coral reefs, shallow lagoons and coconut trees fringing the island edges.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img class="logo" src="images/logo.jpg" alt="Paradise Gateways logo">
+        <span class="brand-title">Paradise Gateways</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="iconicplace.html" class="nav-link">Iconic Places</a>
+        <a href="adventure.html" class="nav-link">Adventure</a>
+        <a href="resort.html" class="nav-link active">Resorts &amp; Stays</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="tripToggle" aria-label="Open saved trip">
+          <span>My Trip</span>
+          <span class="badge" id="tripCount">0</span>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <span id="themeIcon">&#9790;</span>
+        </button>
+      </div>
     </div>
-</div>
+  </header>
 
+  <main>
+    <section class="hero hero-compact" aria-label="Resorts Banner">
+      <div class="hero-slideshow" id="heroSlideshow">
+        <div class="hero-slides"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+          <p class="hero-eyebrow">Island Accommodations</p>
+          <h1 class="hero-title">Resorts &amp; Stays</h1>
+          <p class="hero-subtitle">Beachside cottages, eco-resorts, and island cruise packages across Lakshadweep.</p>
+        </div>
+        <button class="slide-btn prev" id="prevSlide" aria-label="Previous slide">&#10094;</button>
+        <button class="slide-btn next" id="nextSlide" aria-label="Next slide">&#10095;</button>
+        <div class="slide-dots" id="slideDots" aria-label="Slide indicators"></div>
+      </div>
+    </section>
 
-<div class="card">
-	<div class="ibox">
-		<img src="images/r2.webp">
-	</div>
-	<div class="content">
-	<h2>Lakshadweep Samudram</h2>
-	<p>Lakshadweep Samudram is a tourism package introduced by the Society for Promotion of Nature Tourism and Sports (SPORTS). The cruise begins from Kochi and covers the islands of Kavaratti, Kalpeni and Minicoy by MV Kavaratti.</p>
+    <section class="section container">
+      <div class="section-header">
+        <h2>Featured Resorts &amp; Packages</h2>
+        <p>Comfortable stays surrounded by coral reefs, palm groves, and silver sands.</p>
+      </div>
+
+      <div class="filter-pills" role="group" aria-label="Filter resorts by type">
+        <button type="button" class="pill-btn active" data-filter="all">All</button>
+        <button type="button" class="pill-btn" data-filter="resort">Beach Resorts</button>
+        <button type="button" class="pill-btn" data-filter="cruise">Cruise Packages</button>
+      </div>
+
+      <div class="card-grid">
+        <article class="card" data-category="resort">
+          <div class="card-media">
+            <img src="images/r1.webp" alt="Bangaram Island Beach Resort" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Bangaram Island Beach Resort</h3>
+            <p>Located in the centre of Bangaram Island, offering AC and non-AC accommodations with surreal views of sparkling coral reefs, shallow lagoons, and coconut trees.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="cruise">
+          <div class="card-media">
+            <img src="images/r2.webp" alt="Lakshadweep Samudram" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Lakshadweep Samudram</h3>
+            <p>A tourism package introduced by SPORTS. The cruise begins from Kochi and covers the islands of Kavaratti, Kalpeni, and Minicoy aboard MV Kavaratti.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="resort">
+          <div class="card-media">
+            <img src="images/r3.webp" alt="Kavaratti Island Beach Resort" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Kavaratti Island Beach Resort</h3>
+            <p>Located by the shimmering beaches of north-west Kavaratti and managed by the tourism board, encircled by lush greenery and silver sand.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="resort">
+          <div class="card-media">
+            <img src="images/r4.webp" alt="Minicoy Island Beach Resort" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Minicoy Island Beach Resort</h3>
+            <p>Situated in the south of Lakshadweep's southernmost island close to the historic lighthouse, surrounded by lush coastal greenery.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="resort">
+          <div class="card-media">
+            <img src="images/r5.webp" alt="Kadmat Island Beach Resort" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Kadmat Island Beach Resort</h3>
+            <p>A government-run resort on Kadmat offering air-conditioned and non-AC accommodations surrounded by white beaches and tall palm trees.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="resort">
+          <div class="card-media">
+            <img src="images/r6.avif" alt="Red Corals Beach Resort" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Red Corals Beach Resort</h3>
+            <p>Sloped roofs and individual cottages close to the airport facing the azure waters of Agatti, known for modern facilities and friendly staff.</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="resort">
+          <div class="card-media">
+            <img src="images/r7.webp" alt="Agatti Island Beach Resort" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Agatti Island Beach Resort</h3>
+            <p>Located near the Agatti Aerodrome, featuring beach-side hut accommodations in a serene spot ideal for secluded rejuvenation.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container comment-section">
+        <div class="comment-form-card">
+          <h2>Leave a Comment</h2>
+          <p class="form-subtitle">Share your travel thoughts or questions about staying in Lakshadweep.</p>
+          <form id="commentForm" novalidate>
+            <div class="form-group">
+              <label for="visitorName">Name</label>
+              <input type="text" id="visitorName" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="visitorEmail">Email</label>
+              <input type="email" id="visitorEmail" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="visitorComment">Comment</label>
+              <textarea id="visitorComment" name="comment" rows="4" placeholder="Write your comment..." required></textarea>
+            </div>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary">Post Comment</button>
+          </form>
+        </div>
+
+        <div class="comments-list-card">
+          <h3>Recent Comments</h3>
+          <div id="commentsList" class="comments-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Paradise Gateways &mdash; Lakshadweep Travel Guide.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="iconicplace.html">Iconic Places</a>
+        <a href="adventure.html">Adventure</a>
+      </div>
     </div>
-</div></div>
+  </footer>
 
-<div class="two">
-<div class="card">
-	<div class="ibox">
-		<img src="images/r3.webp">
-	</div>
-	<div class="content">
-	<h2>Kavaratti Island Beach Resort</h2>
-	<p>Located by the shimmering beaches of the north-west Kavaratti, the beach resort is handled by the government tourism board. Lush greenery and silver sand encircles this beach resort.</p>
-    </div>
-</div>
-
-
-
-<div class="card">
-	<div class="ibox">
-		<img src="images/r4.webp">
-	</div>
-	<div class="content">
-	<h2>Minicoy Island Beach Resort</h2>
-	<p>Located in south of the southern-most Lakshadweep Island, the Minicoy Island beach resort is run by the tourism board. The resort is situated close to the light house and it is surrounded by lush greenery.  </p>
-    </div>
-</div></div>
-
-<div class="three">
-<div class="card">
-	<div class="ibox">
-		<img src="images/r5.webp">
-	</div>
-	<div class="content">
-	<h2>Kadmat Island Beach Resort</h2>
-	<p>Kadmat Island Beach Resort is a government-run resort on the island of Kadmat offering air-conditioned and non-AC accommodation packed with all amenities. The resort is surrounded by white beaches and tall palm trees.  </p>
-    </div>
-</div>
-
-<div class="card">
-	<div class="ibox">
-		<img src="images/r6.avif">
-	</div>
-	<div class="content">
-	<h2>Red Corals Beach Resort</h2>
-	<p>Sloped roofs and individual cottages welcome visitors here. The resort is situated close to the Airport and faces the azure waters of Agatti. The resort has earned credits for its modern facilities and a friendly staff.</p>
-    </div>
-</div></div>
-
-<div class="card">
-	<div class="ibox">
-		<img src="images/r7.webp">
-	</div>
-	<div class="content">
-	<h2>Agatti Island Beach Resort</h2>
-	<p>Located in Agatti, the resort is government-run and lies not far from the Agatti Aerodrome. The beach-side hut accommodation lies at a serene spot perfect for secluded rejuvenation.</p>
-    </div>
-</div>
-<fieldset style="width:40%; background-color:white; height:350px;" >
-	
-
-<form >
-	<h3 >Leave a Comment</h3>
-	<table>
-
-
-		<tr>
-			<th>Name</th></tr>
-			<tr>
-			<td><input type="text" name="Name" id="name"></td>
-		</tr>
-		<tr>
-			<th>Email</th></tr>
-			<tr><td><input type="email" name="Email" id="email"></td>
-		</tr>
-		<tr>
-			<th>Comment</th></tr>
-			<tr><td><textarea name="Comment" rows="5" cols="20" id="comment"></textarea></td>
-		</tr>
-		<tr>
-			
-			<td><input type="button" name="Post a Comment" value="Post a Comment" onclick="validate()"></td>
-		</tr>
-
-	</table>
-</form>
-</fieldset>
-</fieldset>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
